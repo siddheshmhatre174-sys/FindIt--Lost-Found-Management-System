@@ -1,0 +1,23 @@
+# Java / Maven
+**/target/
+**/bin/
+**/.classpath
+**/.project
+**/.settings/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local environment and logs
+**/.env
+**/*.log
+
+# Local secrets and generated files
+.env.*
+!.env.example
+**/uploads/**
+.DS_Store
+.idea/
+*.iml
